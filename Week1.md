@@ -1,3 +1,8 @@
-Dag1:
-SVG experimenteren
-d3.js exploren
+# Dag1:
+* SVG experimenteren
+* d3.js exploren
+
+
+Ik heb geleerd om een eigen SVG te maken. Hierbij heb ik kennis gemaakt met rect, circ en path doen. [Codepen](https://codepen.io/jabir_tisou/pen/ExvRbEd).
+
+Ik heb ook op d3.js gekeken wat er allemaal valt te maken. Ik ben van plan om bigmac index gegografisch te gaan visualiseren. Dus op een wereldkaart.
