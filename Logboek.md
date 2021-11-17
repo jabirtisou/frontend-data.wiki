@@ -16,3 +16,11 @@ Ik heb ook op d3.js gekeken wat er allemaal valt te maken. Ik ben van plan om bi
 # Dag 3
 
 * Dataset in grafiek ophalen
+
+# Dag 4
+
+* Dataset dubbele values weghalen.
+
+# Dag 5
+
+* Transitions
