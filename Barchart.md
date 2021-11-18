@@ -147,5 +147,13 @@ const y = d3
 
 Na het inladen van mijn data ben ik erachter gekomen dat er dubbele values in mijn dataset stonden. Hierdoor moest ik mijn fetch bestand gaan aanpassen.
 
+https://stackoverflow.com/questions/15125920/how-to-get-distinct-values-from-an-array-of-objects-in-javascript
+
 ```js
+    const uniqueCountries = [
+      ...new Map(countryByYear.map((item) => [item.name, item])).values(),
+    ];
+
+    return uniqueCountries;
 ```
+
