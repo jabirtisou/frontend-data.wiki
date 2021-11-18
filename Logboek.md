@@ -13,13 +13,14 @@ Ik heb ook op d3.js gekeken wat er allemaal valt te maken. Ik ben van plan om de
 
 * D3 uitproberen
 * barchart visualiseren
-* Dataset in barchart ophalen
 
+D3 geïnstalleerd in react.
 
 ## Dag 3
 
+* Dataset in barchart ophalen
 * Dataset dubbele values weghalen.
-
+Mijn fetch code in mijn project toegevoegd en aangepast.
 
 ## Dag 4
 
@@ -37,9 +38,9 @@ Ik heb ook op d3.js gekeken wat er allemaal valt te maken. Ik ben van plan om de
 
 ##  Dag 2:
 
-* Big Mac prijs tonen
+* Wereldmap landen kleur geven
 
 ##  Dag 3:
 
-* Wereldmap landen kleur geven
+* Big Mac prijs tonen
 
